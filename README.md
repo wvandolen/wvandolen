@@ -1,6 +1,6 @@
 ## Hallo / 問安 / Hello / こんにちは / Salut / Привет / Hola
 ## About wvandolen:
-cannot code whatsoever, uses AI.
+claude does the work 'round here
 
 enjoys 3D printing, screwing around with technology
 
