@@ -4,7 +4,7 @@ claude does the work 'round here
 
 enjoys 3D printing, screwing around with technology
 
-"Alles Außer Butter."
+"Fear not child, for what will happen, will happen." -- "Alles Außer Butter."
 ## 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EstrellaXD/EstrellaXD/dist/github-snake-dark.svg" />
